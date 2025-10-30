@@ -1,0 +1,11 @@
+#root, html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.2rem;
+  }
+}
